@@ -1,12 +1,13 @@
+# ASCII Art
 ascii_art="
-            
+
 __________                           ___________                         
 \____    /___.__. ____   ____ ___  __\_   _____/__________  ____   ____  
   /     /<   |  |/    \_/ __ \\  \/  /|    __)/  _ \_  __ \/ ___\_/ __ \ 
  /     /_ \___  |   |  \  ___/ >    < |     \(  <_> )  | \/ /_/  >  ___/ 
 /_______ \/ ____|___|  /\___  >__/\_ \\___  / \____/|__|  \___  / \___  >
         \/\/         \/     \/      \/    \/             /_____/      \/ 
-                                 
+
 "
 
 # Colors
@@ -37,15 +38,5 @@ curl -fsSL https://deb.nodesource.com/setup_20.x | sudo -E bash -
 sudo apt-get install nodejs -y 
 sudo apt install git -y
 
-echo_message "* Installed Dependencies"
 
-echo "*Panel Owner = @HopingBoyz"
-
-# Create directory, clone repository, and install files
-
-git clone https://github.com/dragonlabsdev/v3panel && cd v3panel && apt install zip -y && unzip panel.zip && cd panel && npm install && npm run seed && npm run createUser && npm i -g pm2 && pm2 start .
-
-echo_message "* Installed Files"
-
-echo_message "* Starting Skyport"
-echo "* Skyport Installed and Started on Port 3001"
+git clone https://github.com/dragonlabsdev/v3panel && cd v3panel && apt install zip -y && unzip panel.zip && npm install && npm run seed && npm run createUser && npm i -g pm2 && pm2 start .
